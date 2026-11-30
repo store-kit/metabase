@@ -1,1 +1,1 @@
-FROM metabase/metabase:v0.65.4
+FROM metabase/metabase:v0.65.6
